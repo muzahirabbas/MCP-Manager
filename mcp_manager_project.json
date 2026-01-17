@@ -1,0 +1,11 @@
+{
+  "managed_files": [
+    "E:/coder/scp/MCP_Manager/2.json",
+    "E:/coder/scp/MCP_Manager/1.json"
+  ],
+  "catalog": {
+    "Canva": {
+      "test": "ss"
+    }
+  }
+}
